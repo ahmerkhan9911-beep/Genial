@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@plugin "daisyui";
+.mainWidth{
+    width: 70%;
+    margin: auto;
+}
+@media (max-width:1122px) {
+    .mainWidth{
+    width: 80%;
+    margin: auto;
+    }
+}
+@media (max-width:950px) {
+    .mainWidth{
+    width: 90%;
+    margin: auto;
+    }
+}
+@media (max-width:814px) {
+    .mainWidth{
+    width: 95%;
+    margin: auto;
+    }
+}
